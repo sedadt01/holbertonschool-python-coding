@@ -10,5 +10,5 @@ if last_digit == 0:
 elif last_digit > 5:
     outcome = "is greater than 5"
 else:
-    outcome = "is less then 6 and not 0"
+    outcome = "is less than 6 and not 0"
 print("Last digit of {} is {} and {}".format(number,last_digit,outcome))
